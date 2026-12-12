@@ -8,10 +8,10 @@
 ATmega128-based multi-sensor environmental monitoring system with I2C, UART and Zigbee communication.
 
 ## Features
-- BMP280, TSL2561, MQ135, AHT20 sensors
+- BMP280, TSL2561, AHT20 (I2C) and RTD (ADC) sensors
 - Custom I2C (TWI) implementation at 100kHz
 - Zigbee wireless communication (Xbee S2)
-- Flask real-time dashboard
+- Python ground-station GUI with live plots and logging
 
 ## Hardware
 - Microcontroller: ATmega128 @ 8MHz
@@ -22,7 +22,7 @@ ATmega128-based multi-sensor environmental monitoring system with I2C, UART and 
 **https://dvvansia.github.io/prl-wsn-project**
 
 ## Firmware
-- 336 lines of embedded C
+- Embedded C in Atmel Studio (source code not published in this repository)
 - Sensor calibration algorithms
 - Temperature and pressure compensation
 - Dual-channel lux calculation
@@ -31,3 +31,6 @@ ATmega128-based multi-sensor environmental monitoring system with I2C, UART and 
 MSc Space Sciences and Technologies  
 University of Bremen, Germany  
 GitHub: https://github.com/dvvansia
+
+## License
+MIT, see [LICENSE](LICENSE).

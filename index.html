@@ -308,7 +308,7 @@ body {
         <text class="schematic-text" x="630" y="155" style="animation-delay: 1.4s;">TSL2561</text>
         
         <circle class="schematic-circle" cx="150" cy="350" r="40" style="animation-delay: 1.5s;"/>
-        <text class="schematic-text" x="135" y="355" style="animation-delay: 1.7s;">MQ135</text>
+        <text class="schematic-text" x="135" y="355" style="animation-delay: 1.7s;">RTD</text>
         
         <circle class="schematic-circle" cx="650" cy="350" r="40" style="animation-delay: 1.8s;"/>
         <text class="schematic-text" x="635" y="355" style="animation-delay: 2.0s;">AHT20</text>
@@ -371,7 +371,7 @@ body {
     <div class="feature-box">
       <div class="feature-number">01</div>
       <h3 class="feature-title">Multi-Sensor Array</h3>
-      <p class="feature-desc">BMP280 (Temp/Pressure), TSL2561 (Ambient Light), MQ135 (Gas Quality), AHT20 (Humidity) — all calibrated for accuracy</p>
+      <p class="feature-desc">BMP280 (Temp/Pressure), TSL2561 (Ambient Light), RTD (Temperature, ADC), AHT20 (Humidity) — all calibrated for accuracy</p>
     </div>
     
     <div class="feature-box">
@@ -388,8 +388,8 @@ body {
     
     <div class="feature-box">
       <div class="feature-number">04</div>
-      <h3 class="feature-title">Real-Time Dashboard</h3>
-      <p class="feature-desc">Flask web application with serial communication for live sensor data visualization</p>
+      <h3 class="feature-title">Ground-Station GUI</h3>
+      <p class="feature-desc">Python desktop GUI that reads the radio link over serial, plots telemetry live and logs it</p>
     </div>
     
     <div class="feature-box">
@@ -401,7 +401,7 @@ body {
     <div class="feature-box">
       <div class="feature-number">06</div>
       <h3 class="feature-title">Sensor Calibration</h3>
-      <p class="feature-desc">BMP280 temperature compensation, TSL2561 dual-channel lux calculation, MQ135 Rs/R0 ratio methods</p>
+      <p class="feature-desc">BMP280 temperature compensation, TSL2561 dual-channel lux calculation, RTD resistance-to-temperature conversion</p>
     </div>
   </div>
   
@@ -419,7 +419,7 @@ body {
     </tr>
     <tr>
       <td>Sensors</td>
-      <td>BMP280, TSL2561, MQ135, AHT20</td>
+      <td>BMP280, TSL2561, AHT20, RTD</td>
     </tr>
     <tr>
       <td>Communication</td>
@@ -439,11 +439,11 @@ body {
     </tr>
     <tr>
       <td>Firmware</td>
-      <td>336 lines embedded C, Atmel Studio</td>
+      <td>Embedded C, Atmel Studio (source not published here)</td>
     </tr>
     <tr>
       <td>Dashboard</td>
-      <td>Flask + Python, serial communication, 1s refresh</td>
+      <td>Python GUI, serial communication, live plots and logging</td>
     </tr>
   </table>
   
